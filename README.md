@@ -152,7 +152,7 @@ This is an independent personal project. It is not affiliated with or endorsed b
 # Repository Structure
 
 ```text
-personal-governance-agent/
+PersonalGovernanceAgent/
 │
 ├── CLAUDE.md                    (instructions for Claude Code)
 │
