@@ -43,6 +43,8 @@ Just curious? Say **"run the demo"** to try it on the fictional example first.
 | `journals/daily_scorecard_template.md` | `journals/YYYY-MM-DD.md` (daily) |
 | `reviews/weekly_review_template.md` | `reviews/YYYY-Www.md` (weekly) |
 
+For the daily, weekly and monthly routine, and the script that summarizes your scorecards, see [Usage](docs/usage.md).
+
 The [Constitution](constitution/constitution.md) is a starting point, not a doctrine. Read it, then amend it until it is yours.
 
 **Before you add personal data,** read [Privacy](#privacy) and the [Disclaimer](#disclaimer).
@@ -121,21 +123,6 @@ This is an independent personal project. It is not affiliated with or endorsed b
 
 ---
 
-# Philosophy
-
-The system is based on the following principles:
-
-- Long-term well-being is more important than short-term optimization.
-- Awareness supports action.
-- Health is a foundational asset.
-- Relationships are essential to a flourishing life.
-- Meaning matters more than comfort alone.
-- Continuous learning is a lifelong responsibility.
-- Evidence should inform decisions.
-- Simple systems are preferred over complex systems.
-
----
-
 # Repository Structure
 
 ```text
@@ -171,6 +158,9 @@ personal-governance-agent/
 │   ├── YYYY-MM-DD.md            (current month's scorecards, git-ignored)
 │   └── archive/YYYY-MM/         (finished months, moved at the monthly review)
 │
+├── docs/
+│   └── usage.md                 (review routine and law evidence)
+│
 ├── examples/                    (a fictional person's filled-in week)
 │   └── robin/
 │       ├── ...                  (same folders as above, filled in)
@@ -201,92 +191,9 @@ The governance system should never become a second job.
 
 ---
 
-# Operating Cycle
-
-Matches Article XV of the Constitution. Reviews should be brief.
-
-## Daily
-
-```text
-Observe
-→ Plan
-→ Act
-→ Record (daily scorecard)
-```
-
-## Weekly
-
-```text
-Review habits
-→ Learn
-→ Adjust
-→ Propose law candidates
-```
-
-## Monthly
-
-```text
-Review objectives
-→ Evaluate progress
-→ Adopt or retire laws
-→ Update current situation (context)
-```
-
-## Quarterly
-
-```text
-Review life balance
-→ Reassess priorities
-→ Refine objectives
-→ Update context (profile and private)
-```
-
-## Yearly
-
-```text
-Review Constitution
-→ Amend only when needed
-```
-
----
-
 # Decision Framework
 
 The questions for evaluating significant decisions live in `prompts/executive_agent_prompt.md`, so the agent applies them too.
-
----
-
-# Law Evidence
-
-`scripts/tally.py` summarizes every field in the daily scorecards (ratings listed, yes/no fields counted) as evidence for `governance/laws.md` during the weekly review. It works with any set of laws.
-
-```text
-python scripts/tally.py                          # last 7 days
-python scripts/tally.py 2026-10-20               # from a date to today
-python scripts/tally.py 2026-10-20 2026-10-26    # date range
-```
-
-The script needs Python 3.9 or newer and uses only the standard library. If `python` is not on PATH, create a local virtual environment with [uv](https://docs.astral.sh/uv/) (it is git-ignored):
-
-```text
-uv venv .venv
-.venv\Scripts\python scripts\tally.py            # Windows
-.venv/bin/python scripts/tally.py                # macOS / Linux
-```
-
----
-
-# Future Vision
-
-Potential future enhancements:
-
-- Wearable integration
-- Sleep and activity tracking
-- Automated journaling
-- Executive-agent notifications
-- AI-assisted planning
-- AI-assisted reviews
-- Personal law generation based on evidence
 
 ---
 
