@@ -9,16 +9,42 @@ Plain-text files that turn an AI assistant into a personal executive agent: you 
 
 For people who want their habits and plans to follow from their values, and who are comfortable editing text files.
 
-**What you get** (shortened from the [fictional example](examples/README.md)):
+## What you get
+
+These examples are shortened from a [fictional person's week](examples/README.md).
+
+**Every day, a brief** built from your values, your goals and how your week is really going:
 
 > **Missed yesterday:** exercise, once. A run today keeps it at one.
 >
 > **Top 3 priorities**
-> 1. Run 5 km before work. You rarely manage it afterwards.
-> 2. Studio hour first. Start page 10 before opening email.
-> 3. Agree dates with both clients today, with two spare working days in each.
+> 1. **Run 5 km before work.** You rarely manage it afterwards.
+> 2. **Studio hour first.** Start page 10 before opening email.
+> 3. **Agree dates with both clients today,** with two spare working days in each.
+>
+> **Schedule**
+>
+> | Time | What |
+> |---|---|
+> | 07:30 | Easy 5 km run |
+> | 09:30 | Studio hour: page 10 |
+> | 10:30 | Client work, starting with the two date emails |
+> | 17:30 | Stop; piano or reading |
+> | 23:30 | Lights out |
+>
+> **Health:** sleep averaged 6.9 last week, with a low of 5 after the 00:30 night. Keep tonight ordinary.
 >
 > **Risk:** two client projects run until the end of March, so last week's late nights could repeat.
+>
+> **Today is a success if:** the run is done, page 10 got its hour, both dates are sent, and lights are out by 23:30.
+
+**Every week, evidence** of whether your own rules are working:
+
+> **Sleep First** (lights out by 23:30 on work nights): 3 of 5 work nights. Both misses were around a client deadline.
+
+**Over time, better rules** drawn from what happened, which you choose to adopt or not:
+
+> **Proposed: Deadline Buffer.** Tell clients a delivery date two working days later than my own plan.
 
 ---
 
