@@ -1,0 +1,31 @@
+# Privacy rule: no file containing personal data is ever committed.
+# Everything is ignored by default, at the top level and in the personal-data
+# folders. To share something new at the top level, add it here deliberately.
+
+/*
+!/.gitattributes
+!/.gitignore
+!/CLAUDE.md
+!/LICENSE
+!/README.md
+!/assets/
+!/constitution/
+!/context/
+!/examples/
+!/governance/
+!/journals/
+!/prompts/
+!/reviews/
+!/scripts/
+
+# Personal-data folders: only reusable templates are tracked.
+/context/*
+!/context/*_template.md
+/governance/*
+!/governance/*_template.md
+/journals/*
+!/journals/*_template.md
+/reviews/*
+!/reviews/*_template.md
+
+__pycache__/
